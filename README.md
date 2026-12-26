@@ -107,5 +107,6 @@ listen: "orderbook:updated" | "trade"
 
 ## Contact Information
 
-- Telegram: https://t.me/DevCutup
-- Twitter: https://x.com/devcutup
+- Gmail: devcutup@gmail.com
+- Telegram: https://t.me/JanusCutup
+- Whatsapp: https://wa.me/18107102100
